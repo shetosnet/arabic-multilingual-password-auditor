@@ -37,6 +37,7 @@ Generic estimators know English dictionaries and QWERTY. Tested with `zxcvbn` 4.
 
 ## What it detects
 - **Keyboard walks** on Arabic, QWERTY and AZERTY layouts. A walk costs almost all the entropy of the characters it covers.
+- **Common Arabic words:** the 4,000 most frequent Arabic words (4+ letters) are flagged, so a password built from everyday Arabic words is not mistaken for a strong random one.
 - **Dictionary words + substitutions:** about 10,000 common passwords, 240+ Arabic/Egyptian names and words, leetspeak (`P@ssw0rd`) and Arabizi (`mo7amed`, `a7med`).
 - **Arabic typed on an English keyboard** (e.g. `lpl]` = محمد), and Arabic-Indic digits (`٠١٢٣`).
 - **Personal-data patterns:** Egyptian mobile numbers (010/011/012/015), dates (DDMMYYYY / YYYYMMDD), years.
@@ -128,6 +129,7 @@ print(r.json()["status"])   # WEAK
 - Scoring is an **estimate** (entropy + patterns), not a cracking tool. A password built from words that are not in the dictionaries can score higher than it deserves, and passphrases of uncommon words are scored by characters, not words.
 - The policies `Standard_Policy` and `Enterprise_Strict` are this API's own baselines, **not** NIST SP 800-63B.
 - Common-password list: [SecLists](https://github.com/danielmiessler/SecLists) (MIT).
+- Arabic common-words list: derived from the FrequencyWords project by Hermit Dave (OpenSubtitles 2018 Arabic frequency data), licensed under CC BY-SA 4.0.
 
 ## Examples
 
@@ -140,3 +142,4 @@ python examples/python/analyze.py 'Ahmed@01012345678'
 
 ## License
 MIT (examples). See [LICENSE](LICENSE).
+
