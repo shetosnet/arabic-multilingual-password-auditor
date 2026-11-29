@@ -29,7 +29,7 @@ Generic estimators know English dictionaries and QWERTY. Tested with `zxcvbn` 4.
 | `شسيبل` | 1 | WEAK (7) |
 | `ضصثقفغعهخ` | **3** | WEAK (7) |
 | `Ahmed@01012345678` | **3** | WEAK (37) |
-| `a7med.3ali` | **3** | WEAK (38) |
+| `a7med.3ali` | **3** | WEAK (36) |
 | `azertyuiop` | 1 | WEAK (0) |
 | `k9#Xv!2mQ@7zLp$w` | 4 | STRONG (100) |
 
@@ -142,4 +142,5 @@ python examples/python/analyze.py 'Ahmed@01012345678'
 
 ## License
 MIT (examples). See [LICENSE](LICENSE).
+
 
