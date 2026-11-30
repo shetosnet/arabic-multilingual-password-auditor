@@ -129,7 +129,6 @@ print(r.json()["status"])   # WEAK
 - Scoring is an **estimate** (entropy + patterns), not a cracking tool. A password built from words that are not in the dictionaries can score higher than it deserves, and passphrases of uncommon words are scored by characters, not words.
 - The policies `Standard_Policy` and `Enterprise_Strict` are this API's own baselines, **not** NIST SP 800-63B.
 - Common-password list: [SecLists](https://github.com/danielmiessler/SecLists) (MIT).
-- Arabic common-words list: derived from the FrequencyWords project by Hermit Dave (OpenSubtitles 2018 Arabic frequency data), licensed under CC BY-SA 4.0.
 
 ## Examples
 
@@ -139,6 +138,10 @@ Ready-to-run code in [`examples/`](examples/): **cURL, Python (single + batch au
 export ZYLA_API_KEY=your_key
 python examples/python/analyze.py 'Ahmed@01012345678'
 ```
+
+## Credits and attribution
+- **Arabic common-words list:** derived from the [FrequencyWords](https://github.com/hermitdave/FrequencyWords) project by Hermit Dave (OpenSubtitles 2018 Arabic frequency data), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: filtered to the 4,000 most frequent words of 4+ letters and normalized for password matching. That derived word list stays under CC BY-SA 4.0.
+- **Common-password list:** [SecLists](https://github.com/danielmiessler/SecLists) (MIT).
 
 ## License
 MIT (examples). See [LICENSE](LICENSE).
